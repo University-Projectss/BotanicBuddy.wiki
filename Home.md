@@ -8,7 +8,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 1. Se pornește de la un scenariu propriu care descrie cerințele sistemului ce urmează a fi dezvoltat - [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document), acesta fiind însoțit de o Diagramă de Cazuri de Utilizare - **Use Case Diagram** (Product Owner) 
 
-2. Din Requirements Document vor fi derivate **User Stories** inițiale. Cerințele sistemului vor fi alese astfel încât să rezulte cel puţin 15 User Stories (Product Owner) 
+2. Din Requirements Document vor fi derivate [**User Stories**](https://github.com/orgs/University-Projectss/projects/1) inițiale. Cerințele sistemului vor fi alese astfel încât să rezulte cel puţin 15 User Stories (Product Owner) 
 
 3. User Stories de la punctul anterior vor fi rafinate astfel încât să satisfacă cele 6 criterii **INVEST** - Independent, Negotiable, Valuable to users or customers, Estimable, Small, Testable. Să se justifice modificările făcute. Fiecărei User Story i se va atribui o **prioritate**, care va fi justificată. User Stories rezultate vor alcătui Project Backlog (Product Owner, Dezvoltatori) 
 
@@ -48,7 +48,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 Accentul proiectului de echipa va cădea pe modelarea, designul și implementarea unui proiect software; nu este însă necesară o interfață UI complexă. Se poate implementa proiectul folosind orice limbaj de programare (ne vom concentra pe realizarea modelelor, iar acestea sunt independente de limbaj). Fiecare student trebuie să facă modelarea și implementarea unei părți distincte a proiectului.
 
-- 1 diagramă generală (la nivel de echipă), care să prezinte întreaga soluție
-- câte 2 diagrame (individual), care să arate contribuția personală la proiect - diagramele trebuie să fie de tipuri și categorii diferite (o diagramă structurală și una de comportament), iar acestea trebuie să fie realizate "de mână", nu generate din cod cu diverse unelte software (de exemplu, diagramele de clasă să nu fie generate din cod OOP sau salvate drept captură de ecran din unelte DB)
-- o aplicație funcțională corespunzătoare diagramelor prezentate - un demo functional + 2 design patterns implementate
-- o prezentare textuală a cerințelor funcționale si non-funcționale identificate și a design patternurilor folosite
+- **1 diagramă generală** (la nivel de echipă), care să prezinte întreaga soluție
+- câte **2 diagrame individuale**, care să arate contribuția personală la proiect - diagramele trebuie să fie de tipuri și categorii diferite (**o diagramă structurală și una de comportament**), iar acestea trebuie să fie realizate "de mână", nu generate din cod cu diverse unelte software (de exemplu, diagramele de clasă să nu fie generate din cod OOP sau salvate drept captură de ecran din unelte DB)
+- o aplicație funcțională corespunzătoare diagramelor prezentate - un **demo** functional + **2 design patterns** implementate
+- o **prezentare textuală a cerințelor** funcționale si non-funcționale identificate și a design patternurilor folosite
