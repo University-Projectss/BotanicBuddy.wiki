@@ -6,5 +6,4 @@ O altă caracteristică a aplicației este obținerea datelor meteo locale. Aces
 
 Pentru a încuraja implicarea activă, aplicația oferă un sistem de recompense și insigne virtuale pentru sarcinile îndeplinite. Acest sistem de gamificare stimulează utilizatorii să rămână implicați în îngrijirea plantelor lor. Aplicația are și o componentă socială, permițând utilizatorilor să creeze postări cu plantele lor în secțiunea dedicată comunității. Utilizatorii pot încărca imagini și descrieri ale plantelor, iar ceilalți membri ai comunității pot interacționa prin reacții.
 
-![image](https://github.com/user-attachments/assets/5c935484-06aa-4246-9d5c-3be98373864d)
 
