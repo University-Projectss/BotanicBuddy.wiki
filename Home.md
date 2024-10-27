@@ -49,6 +49,6 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 Accentul proiectului de echipa va cădea pe modelarea, designul și implementarea unui proiect software; nu este însă necesară o interfață UI complexă. Se poate implementa proiectul folosind orice limbaj de programare (ne vom concentra pe realizarea modelelor, iar acestea sunt independente de limbaj). Fiecare student trebuie să facă modelarea și implementarea unei părți distincte a proiectului.
 
 - 1 diagramă generală (la nivel de echipă), care să prezinte întreaga soluție
-- câte 2 diagrame (individual), care să arate contribuția personală la proiect - diagramele trebuie să fie de tipuri și categorii diferite (o diagramă structurală și una de comportament), iar acestea trebuie să fie realizate "de mână", nu generate din cod (de exemplu, diagramele de clasă să nu fie generate din cod OOP sau salvate drept captură de ecran din unelte DB)
-- o aplicație (funcțională) corespunzătoare diagramelor prezentate - un demo care să funcționeze + 2 design patterns implementate
+- câte 2 diagrame (individual), care să arate contribuția personală la proiect - diagramele trebuie să fie de tipuri și categorii diferite (o diagramă structurală și una de comportament), iar acestea trebuie să fie realizate "de mână", nu generate din cod cu diverse unelte software (de exemplu, diagramele de clasă să nu fie generate din cod OOP sau salvate drept captură de ecran din unelte DB)
+- o aplicație funcțională corespunzătoare diagramelor prezentate - un demo functional + 2 design patterns implementate
 - o prezentare textuală a cerințelor funcționale si non-funcționale identificate și a design patternurilor folosite
