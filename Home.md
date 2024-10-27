@@ -1,4 +1,4 @@
-### **Welcome to Botanic Buddy wiki!**
+**Welcome to Botanic Buddy wiki!**
 
 In aceasta sectiune sunt prezentate cerintele proiectului, atat pentru MOPS (Managementul si Organizarea Sistemelor Software), cat si pentru AMSS (Arhitectura si Modelarea Sistemelor Software). 
 
