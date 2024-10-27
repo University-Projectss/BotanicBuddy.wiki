@@ -8,9 +8,9 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 1. Se pornește de la un scenariu propriu care descrie cerințele sistemului ce urmează a fi dezvoltat - [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document), acesta fiind însoțit de o Diagramă de Cazuri de Utilizare - **Use Case Diagram** (Product Owner) 
 
-2. Din Requirements Document vor fi derivate [**User Stories**](https://github.com/orgs/University-Projectss/projects/1) inițiale. Cerințele sistemului vor fi alese astfel încât să rezulte cel puţin 15 User Stories (Product Owner) 
+2. Din Requirements Document vor fi derivate [**User Stories**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-User-stories) inițiale. Cerințele sistemului vor fi alese astfel încât să rezulte cel puţin 15 User Stories (Product Owner) 
 
-3. User Stories de la punctul anterior vor fi rafinate astfel încât să satisfacă cele 6 criterii **INVEST** - Independent, Negotiable, Valuable to users or customers, Estimable, Small, Testable. Să se justifice modificările făcute. Fiecărei User Story i se va atribui o **prioritate**, care va fi justificată. User Stories rezultate vor alcătui Project Backlog (Product Owner, Dezvoltatori) 
+3. User Stories de la punctul anterior vor fi rafinate astfel încât să satisfacă cele 6 criterii **INVEST** - Independent, Negotiable, Valuable to users or customers, Estimable, Small, Testable. Să se justifice modificările făcute. Fiecărei User Story i se va atribui o **prioritate**, care va fi justificată. User Stories rezultate vor alcătui [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1) (Product Owner, Dezvoltatori) 
 
 4. Să se **estimeze** efortul (în story points) pentru fiecare User Story folosind Planning Poker și să se justifice estimarea (Dezvoltatori) 
 
