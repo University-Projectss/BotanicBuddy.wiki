@@ -6,7 +6,7 @@ In aceasta sectiune sunt prezentate cerintele proiectului, atat pentru MOPS (Man
 
 Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei își va asuma rolul de Product Owner, ceilalți fiind Dezvoltatori. Dintre Dezvoltatori, unul iși va asuma simultan și rolul de Scrum Master. În echipă nu vor exista Testeri dedicați, testarea unitară fiind inclusă în procesul de implementare, iar testarea de acceptanță va fi făcută încrucișat (de către un alt Dezvoltator decât cel care a realizat implementarea). 
 
-1. Se pornește de la un scenariu propriu care descrie cerințele sistemului ce urmează a fi dezvoltat - **Requirements Document**, acesta fiind însoțit de o Diagramă de Cazuri de Utilizare - **Use Case Diagram** (Product Owner) 
+1. Se pornește de la un scenariu propriu care descrie cerințele sistemului ce urmează a fi dezvoltat - [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document), acesta fiind însoțit de o Diagramă de Cazuri de Utilizare - **Use Case Diagram** (Product Owner) 
 
 2. Din Requirements Document vor fi derivate **User Stories** inițiale. Cerințele sistemului vor fi alese astfel încât să rezulte cel puţin 15 User Stories (Product Owner) 
 
