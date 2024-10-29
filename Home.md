@@ -6,7 +6,7 @@ In aceasta sectiune sunt prezentate cerintele proiectului, atat pentru MOPS (Man
 
 Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei își va asuma rolul de Product Owner, ceilalți fiind Dezvoltatori. Dintre Dezvoltatori, unul iși va asuma simultan și rolul de Scrum Master. În echipă nu vor exista Testeri dedicați, testarea unitară fiind inclusă în procesul de implementare, iar testarea de acceptanță va fi făcută încrucișat (de către un alt Dezvoltator decât cel care a realizat implementarea). 
 
-1. Se pornește de la un scenariu propriu care descrie cerințele sistemului ce urmează a fi dezvoltat - [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document), acesta fiind însoțit de o Diagramă de Cazuri de Utilizare - **Use Case Diagram** (Product Owner) 
+1. Se pornește de la un scenariu propriu care descrie cerințele sistemului ce urmează a fi dezvoltat - [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document), acesta fiind însoțit de o Diagramă de Cazuri de Utilizare - [**Use Case Diagram**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-&-AMSS-%E2%80%90-Use-Case-Diagram) (Product Owner) 
 
 2. Din Requirements Document vor fi derivate [**User Stories**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-User-stories) inițiale. Cerințele sistemului vor fi alese astfel încât să rezulte cel puţin 15 User Stories (Product Owner) 
 
@@ -48,7 +48,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 Accentul proiectului de echipa va cădea pe modelarea, designul și implementarea unui proiect software; nu este însă necesară o interfață UI complexă. Se poate implementa proiectul folosind orice limbaj de programare (ne vom concentra pe realizarea modelelor, iar acestea sunt independente de limbaj). Fiecare student trebuie să facă modelarea și implementarea unei părți distincte a proiectului.
 
-- **1 diagramă generală** (la nivel de echipă), care să prezinte întreaga soluție
+- [**1 diagramă generală**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-&-AMSS-%E2%80%90-Use-Case-Diagram) (la nivel de echipă), care să prezinte întreaga soluție
 - câte **2 diagrame individuale**, care să arate contribuția personală la proiect - diagramele trebuie să fie de tipuri și categorii diferite (**o diagramă structurală și una de comportament**), iar acestea trebuie să fie realizate "de mână", nu generate din cod cu diverse unelte software (de exemplu, diagramele de clasă să nu fie generate din cod OOP sau salvate drept captură de ecran din unelte DB)
 - o aplicație funcțională corespunzătoare diagramelor prezentate - un **demo** functional + **2 design patterns** implementate
 - o **prezentare textuală a cerințelor** funcționale si non-funcționale identificate și a design patternurilor folosite
