@@ -23,7 +23,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 - **diagrama bazei de date** (Scrum Master, Dezvoltatori)
 
 8. Se vor realiza urmatoarele diagrame (Scrum Master, Dezvoltatori, Product Owner) incluse în Project Backlog:
-- **diagrama UML de cazuri de utilizare**
+- [**diagrama UML de cazuri de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram)
 - [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram)
 
 9. Să se implementeze User Stories:  
