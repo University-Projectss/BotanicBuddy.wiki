@@ -18,7 +18,7 @@ Subiectele abordate in fiecare meeting:
 | Recunoasterea automata a plantei incarcate de utilizator| Robert |
 
 User Stories preluate din Sprint-ul anterior: 
-- nu este cazul 
+- fiind primul Sprint, nu este cazul 
 
 Alte observatii: dezvoltarea frontend va incepe din a doua saptamana a Sprint-ului
 
@@ -36,7 +36,7 @@ Alte observatii: dezvoltarea frontend va incepe din a doua saptamana a Sprint-ul
 
 - Ce nu a mers bine: sincronizare dezvoltare backend - frontend 
 
-- Ce masuri luam: comunicam mai mult backend - frontend 
+- Ce masuri luam: comunicam mai mult in dezvoltarea backend - frontend 
 
 ***
 
