@@ -55,7 +55,7 @@ Alte observatii: dezvoltarea frontend va incepe din a doua saptamana a Sprint-ul
 User Stories preluate din Sprint-ul anterior: 
 - nu este cazul, au fost dezvoltate toate functionalitatile propuse Sprint-ul anterior
 
-Alte observatii: nu este cazul 
+Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizarea diagramelor)
 
 **Sprint Review -  1 decembrie**
 
