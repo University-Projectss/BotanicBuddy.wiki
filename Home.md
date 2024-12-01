@@ -14,7 +14,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 4. Să se **estimeze** efortul (în story points) pentru fiecare User Story folosind Planning Poker și să se justifice estimarea (Dezvoltatori) 
 
-5. Se completeaza **Sprint Backlog** in **Planning Meeting** (care are loc in prima zi a Sprint-ului). În mod normal, Sprint Backlog nu va cuprinde toate User Stories din Project Backlog, din contră, având în vedere durata redusă a sprint-ului și dimensiunea echipei, este de așteptat ca doar o parte din ele să poată fi incluse în Sprint Backlog, selecția fiind făcută în funcție de estimarea efortului și priorități (Dezvoltatori, Scrum Master, Product Owner) 
+5. Se completeaza **Sprint Backlog** in [**Planning Meeting**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Planning-meeting) (care are loc in prima zi a Sprint-ului). În mod normal, Sprint Backlog nu va cuprinde toate User Stories din Project Backlog, din contră, având în vedere durata redusă a sprint-ului și dimensiunea echipei, este de așteptat ca doar o parte din ele să poată fi incluse în Sprint Backlog, selecția fiind făcută în funcție de estimarea efortului și priorități (Dezvoltatori, Scrum Master, Product Owner) 
 
 6. Se va folosi un **tool** pentru **project management** și **issue tracking** (Dezvoltatori, Scrum Master, Product Owner) 
 
