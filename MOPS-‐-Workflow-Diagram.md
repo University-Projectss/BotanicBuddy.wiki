@@ -10,7 +10,4 @@
 
 *** 
 
-![image](https://github.com/user-attachments/assets/fd500293-9e0a-448f-a4c7-8bfe8c7574cb)
-
-
-
+![image](https://github.com/user-attachments/assets/b4164cb1-efe0-49a7-8475-e3293e8fd6a8)
