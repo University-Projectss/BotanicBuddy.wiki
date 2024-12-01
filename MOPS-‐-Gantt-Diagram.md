@@ -4,7 +4,7 @@
 
 ---------------------------
 
-Diagrama Gantt - **Dezvoltarea functionalitatilor** implica dezvoltarea tehnica (backend si frontend) a aplicatiei pentru a livra functionalitatile propuse. Abordarea User Story-urilor si impartirea acestora pe Sprint-uri poate fi accesata [aici](https://github.com/orgs/University-Projectss/projects/1/views/4)
+Diagrama Gantt - **Dezvoltarea functionalitatilor** implica dezvoltarea tehnica (backend si frontend) a aplicatiei pentru a livra functionalitatile propuse. Abordarea User Story-urilor si impartirea acestora pe Sprint-uri poate fi accesata [aici](https://github.com/orgs/University-Projectss/projects/1/views/4).
 
 ![image](https://github.com/user-attachments/assets/eedc1e02-e726-4a39-82f6-a2bc245c9705)
 
