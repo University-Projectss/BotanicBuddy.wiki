@@ -67,7 +67,7 @@ Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizare
 
 **Sprint Retrospective - 1 decembrie**
 
-- Ce a mers bine: buna organizare, atingerea obiectivelor stabilite initial, comunicare mai buna intre dezvoltarea backend si frontend
+- Ce a mers bine: atingerea obiectivelor stabilite initial, comunicare mai buna intre dezvoltarea backend si frontend
 
 - Ce nu a mers bine: totul a mers bine  
 
