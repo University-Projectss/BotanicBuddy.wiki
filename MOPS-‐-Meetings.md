@@ -30,7 +30,7 @@ Alte observatii: dezvoltarea frontend va incepe din a doua saptamana a Sprint-ul
 | Adaugarea plantelor in profil prin intermediul fotografiilor | 100% |
 | Recunoasterea automata a plantei incarcate de utilizator| 100% |
 
-**Sprint retro - 17 noiembrie**
+**Sprint Retrospective - 17 noiembrie**
 
 - Ce a mers bine: buna organizare, atingerea obiectivelor stabilite initial
 
@@ -65,7 +65,7 @@ Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizare
 | Accesarea unor recomandari de ingrijire a plantelor | 100% |
 | Trimiterea notificarilor despre ingrijirea plantelor | 100% |
 
-**Sprint retro - 1 decembrie**
+**Sprint Retrospective - 1 decembrie**
 
 - Ce a mers bine: buna organizare, atingerea obiectivelor stabilite initial, comunicare mai buna intre dezvoltarea backend si frontend
 
