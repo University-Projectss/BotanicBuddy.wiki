@@ -24,7 +24,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 8. Se vor realiza urmatoarele diagrame (Scrum Master, Dezvoltatori, Product Owner) incluse în Project Backlog:
 - **diagrama UML de cazuri de utilizare**
-- **diagrama Gantt** 
+- [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram)
 
 9. Să se implementeze User Stories:  
 - aproximativ jumătate dintre acestea folosind metoda **Test-Driven Development**, iar restul in mod traditional, însă folosind tehnica **Pair Programming** 
