@@ -19,7 +19,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 6. Se va folosi un **tool** pentru **project management** și **issue tracking** (Dezvoltatori, Scrum Master, Product Owner) 
 
 7. Se vor realiza urmatoarele diagrame (Scrum Master, Dezvoltatori) incluse în Project Backlog: 
-- **diagrama de workflow** a proiectului
+- [**diagrama de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) a proiectului
 - **diagrama bazei de date** (Scrum Master, Dezvoltatori)
 
 8. Se vor realiza urmatoarele diagrame (Scrum Master, Dezvoltatori, Product Owner) incluse în Project Backlog:
