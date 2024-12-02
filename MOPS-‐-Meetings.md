@@ -72,3 +72,23 @@ Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizare
 - Ce nu a mers bine: totul a mers bine  
 
 - Ce masuri luam: nu este cazul 
+
+***
+
+### Sprint 3 (2 decembrie - 16 decembrie)
+
+***
+
+**Sprint Planning - 2 decembrie**
+
+| User Story | Dezvoltatori |
+|:-------------------|:--------|
+| Colectarea datelor meteo pentru recomandari de ingrijire a plantelor | - |
+| Vizualizarea istoricului ingrijirii fiecarei plante | Irina |
+| Accesarea unui Chatbot pentru intrebari suplimentare | Ana |
+
+User Stories preluate din Sprint-ul anterior: 
+- nu este cazul, au fost dezvoltate toate functionalitatile propuse Sprint-ul anterior
+
+Alte observatii: avem de dezvoltat functionalitati complexe care necesita mai mult efort si timp
+
