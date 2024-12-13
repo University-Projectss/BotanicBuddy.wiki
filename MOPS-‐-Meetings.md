@@ -83,9 +83,9 @@ Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizare
 
 | User Story | Dezvoltatori |
 |:-------------------|:--------|
-| Colectarea datelor meteo pentru recomandari de ingrijire a plantelor | - |
-| Vizualizarea istoricului ingrijirii fiecarei plante | Irina |
-| Accesarea unui Chatbot pentru intrebari suplimentare | Ana |
+| Colectarea datelor meteo pentru recomandari de ingrijire a plantelor | Ana, Darius |
+| Vizualizarea istoricului ingrijirii fiecarei plante | Irina, Darius |
+| Accesarea unui Chatbot pentru intrebari suplimentare | Ana, Robert |
 
 User Stories preluate din Sprint-ul anterior: 
 - nu este cazul, au fost dezvoltate toate functionalitatile propuse Sprint-ul anterior
