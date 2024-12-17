@@ -55,11 +55,11 @@ Accentul proiectului de echipa va cădea pe modelarea, designul și implementare
 **Diagramele structurale** ale proiectului cuprind:
 - [**diagrama de pachete**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Package-Diagram) -> Udrea Robert George
 - [**diagrama de componente**]() -> Enescu Irina Stefania 
-- [**diagrama de clase**]() -> Panait Ana-Maria
+- [**diagrama de clase**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Class-Diagram) -> Panait Ana-Maria
 - [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) -> Enescu Irina Stefania 
 
 **Diagramele comportamentale** ale proiectului cuprind:
-- [**diagrama de activitate**]() -> Panait Ana-Maria  
+- [**diagrama de activitate**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram) -> Panait Ana-Maria  
 - [**diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) -> Udrea Robert George
 - [**diagrama de secventă**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Sequence-Diagram) -> Ghita Darius Filip 
 
