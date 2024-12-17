@@ -50,11 +50,11 @@ Accentul proiectului de echipa va cădea pe modelarea, designul și implementare
 
 **Prezentarea textuală a cerințelor** funcționale si non-funcționale ale proiectului poate fi accesată [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document). Vizualizarea de ansamblu a dezvoltării proiectului se rezumă la vizualizarea User Story-urilor. Acestea se pot accesa din [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1). 
 
-**Diagrama generală** a proiectului prezintă întreaga soluție dezvoltată și poate fi accesata [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) - Enescu Irina Stefania. 
+**Diagrama generală** a proiectului prezintă întreaga soluție dezvoltată și poate fi accesata [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) -> Enescu Irina Stefania. 
 
 **Diagramele structurale** ale proiectului cuprind:
 - [**diagrama de pachete**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Package-Diagram) -> Udrea Robert George
-- [**diagrama de componente**]() -> Enescu Irina Stefania 
+- [**diagrama de componente**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Component-Diagram) -> Enescu Irina Stefania 
 - [**diagrama de clase**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Class-Diagram) -> Panait Ana-Maria
 - [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) -> Enescu Irina Stefania 
 
