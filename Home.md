@@ -48,9 +48,9 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 Accentul proiectului de echipa va cădea pe modelarea, designul și implementarea unui proiect software. 
 
-**Prezentarea textuală a cerințelor** funcționale si non-funcționale ale proiectului poate fi accesată [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document). Vizualizarea de ansamblu a dezvoltării proiectului se rezumă la vizualizarea User Story-urilor. Acestea se pot accesa din [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1). 
+**Prezentarea textuală a cerințelor** funcționale si non-funcționale ale proiectului poate fi accesată in [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document). Vizualizarea de ansamblu a dezvoltării proiectului se rezumă la vizualizarea User Story-urilor. Acestea se pot accesa din [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1). 
 
-**Diagrama generală** a proiectului prezintă întreaga soluție dezvoltată și poate fi accesata [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) -> Enescu Irina Stefania. 
+[**Diagrama generală** a proiectului](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) -> Enescu Irina Stefania
 
 **Diagramele structurale** ale proiectului cuprind:
 - [**diagrama de pachete**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Package-Diagram) -> Udrea Robert George
@@ -63,4 +63,4 @@ Accentul proiectului de echipa va cădea pe modelarea, designul și implementare
 - [**diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) -> Udrea Robert George
 - [**diagrama de secventă**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Sequence-Diagram) -> Ghita Darius Filip 
 
-In plus, pentru o buna gestionare a dezvoltarii proiectului am definit si [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram) -> Enescu Irina Stefania. 
+In plus, pentru o buna gestionare a dezvoltarii proiectului am definit si [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram) -> Enescu Irina Stefania 
