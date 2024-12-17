@@ -46,9 +46,21 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 ## AMSS 
 
-Accentul proiectului de echipa va cădea pe modelarea, designul și implementarea unui proiect software; nu este însă necesară o interfață UI complexă. Se poate implementa proiectul folosind orice limbaj de programare (ne vom concentra pe realizarea modelelor, iar acestea sunt independente de limbaj). Fiecare student trebuie să facă modelarea și implementarea unei părți distincte a proiectului.
+Accentul proiectului de echipa va cădea pe modelarea, designul și implementarea unui proiect software. 
 
-- **1 diagramă generală** (la nivel de echipă), care să prezinte întreaga soluție
-- câte **2 diagrame individuale**, care să arate contribuția personală la proiect - diagramele trebuie să fie de tipuri și categorii diferite (**o diagramă structurală și una de comportament**), iar acestea trebuie să fie realizate "de mână", nu generate din cod cu diverse unelte software (de exemplu, diagramele de clasă să nu fie generate din cod OOP sau salvate drept captură de ecran din unelte DB)
-- o aplicație funcțională corespunzătoare diagramelor prezentate - un **demo** functional + **2 design patterns** implementate
-- o **prezentare textuală a cerințelor** funcționale si non-funcționale identificate și a design patternurilor folosite
+**Prezentarea textuală a cerințelor** funcționale si non-funcționale ale proiectului poate fi accesată [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document). Vizualizarea de ansamblu a dezvoltării proiectului se rezumă la vizualizarea User Story-urilor. Acestea se pot accesa din [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1). 
+
+**Diagrama generală** a proiectului prezintă întreaga soluție dezvoltată și poate fi accesata [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) - Enescu Irina Stefania. 
+
+**Diagramele structurale** ale proiectului cuprind:
+- [**diagrama de pachete**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Package-Diagram) -> Udrea Robert George
+- [**diagrama de componente**]() -> Enescu Irina Stefania 
+- [**diagrama de clase**]() -> Panait Ana-Maria
+- [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) -> Enescu Irina Stefania 
+
+**Diagramele comportamentale** ale proiectului cuprind:
+- [**diagrama de activitate**]() -> Panait Ana-Maria  
+- [**diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) -> Udrea Robert George
+- [**diagrama de secventă**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Sequence-Diagram) -> Ghita Darius Filip 
+
+In plus, pentru o buna gestionare a dezvoltarii proiectului am definit si [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram) -> Enescu Irina Stefania. 
