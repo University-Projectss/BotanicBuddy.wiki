@@ -48,7 +48,7 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 
 Accentul proiectului de echipa va cădea pe modelarea, designul și implementarea unui proiect software. 
 
-**Prezentarea textuală a cerințelor** funcționale si non-funcționale ale proiectului BotanicBuddy poate fi accesată in [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document). Vizualizarea de ansamblu a dezvoltării proiectului se rezumă la vizualizarea User Story-urilor definite pe baza Requirements Document. Acestea se pot accesa din [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1). 
+**Prezentarea textuală a cerințelor** funcționale si non-funcționale ale proiectului poate fi accesată in [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document). Vizualizarea de ansamblu a dezvoltării proiectului se rezumă la vizualizarea User Story-urilor definite pe baza Requirements Document. Acestea se pot accesa din [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1). 
 
 [**Diagrama generală a proiectului**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) -> Enescu Irina Stefania
 
