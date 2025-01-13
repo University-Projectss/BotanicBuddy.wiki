@@ -1,0 +1,52 @@
+În ceea ce privește dezvoltarea diagramelor:
+
+👩‍💻 Enescu Irina Stefania 
+* diagrama structurală: [**diagrama de componente**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Component-Diagram) și [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram)
+* diagrama comportamentala: 
+
+👨‍💻 Ghita Darius Filip
+* diagrama structurală: 
+* diagrama comportamentala: [**diagrama de secventă**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Sequence-Diagram)
+
+👩‍💻 Panait Ana-Maria 
+* diagrama structurală:
+* diagrama comportamentala: 
+
+👨‍💻 Udrea Robert George 
+* diagrama structurală: [**diagrama de pachete**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Package-Diagram)
+* diagrama comportamentala: [**diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram)
+
+***
+
+În ceea ce privește dezvoltarea software a aplicației:
+
+🛠️ Enescu Irina Stefania 
+* dezvoltarea functionalitatii de creare a profilului personal de utilizator (backend)
+* implementarea sistemului de autentificare al utilizatorilor (backend)
+* dezvoltarea functionalitatii de adaugare a plantelor in profil (backend)
+* implementarea unui serviciu automat de trimitere a notificarilor de ingrijire a plantelor (backend)
+* implementarea unui endpoint de expunere a plantelor inregistrate de utilizator in forma paginabila (backend)
+* dezvoltarea unui endpoint de exunere a detaliilor fiecarei plante, inclusiv istoricul de ingrijire si recomandarile de ingrijire (backend)
+* dezvoltarea sistemului de gestionare si contorizare a ingrijirii plantelor (backend)
+* implementarea sistemului de arhivare a plantelor (backend)
+
+🛠️ Ghita Darius Filip
+* implementarea paginii de expunere a istoricului de ingrijire a plantelor (frontend)
+* dezvoltarea sistemului de gestionare a ingrijirii plantelor (frontend)
+* implementarea sistemului si a paginii specifice de arhivare a plantelor (frontend)
+* dezvoltarea functionalitatii de stergere a contului de utilizator (frontend)
+
+🛠️ Panait Ana-Maria 
+* integrarea sistemului OpenAI pentru generarea recomandarilor de ingrjire a plantelor (backend)
+* integrarea sistemului de colectare de date meteo in timp real (backend)
+* dezvoltarea sistemului de ChatBot integrat (frontend + backend)
+* dezvoltarea functionalitatii de stergere a contului de utilizator (backend)
+* implementarea unui serviciu automat de trimitere a alertelor meteo (backend)
+* dezvoltarea functionalitatii de adaugare si apreciere de postari (backend)
+
+🛠️ Udrea Robert George 
+* crearea paginii de creare cont de utilizator, respectiv logare (frontend)
+* implementarea sistemului de autentificare al utilizatorilor (frontend)
+* implementarea paginii principale de expunere a plantelor inregistate in profil (frontend)
+* dezvoltarea paginii destinate postarilor despre plante (frontend)
+* dezvoltarea functionalitatii si paginii de adaugare si apreciere a postarilor (frontend)
