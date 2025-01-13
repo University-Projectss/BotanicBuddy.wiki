@@ -26,7 +26,7 @@
 * dezvoltarea functionalitatii de adaugare a plantelor in profil (backend)
 * implementarea unui serviciu automat de trimitere a notificarilor de ingrijire a plantelor (backend)
 * implementarea unui endpoint de expunere a plantelor inregistrate de utilizator in forma paginabila (backend)
-* dezvoltarea unui endpoint de exunere a detaliilor fiecarei plante, inclusiv istoricul de ingrijire si recomandarile de ingrijire (backend)
+* dezvoltarea unui endpoint de expunere a detaliilor fiecarei plante (istoricul de ingrijire si recomandarile de ingrijire) (backend)
 * dezvoltarea sistemului de gestionare si contorizare a ingrijirii plantelor (backend)
 * implementarea sistemului de arhivare a plantelor (backend)
 
