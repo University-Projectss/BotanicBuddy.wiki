@@ -4,6 +4,8 @@
 
 🗂️ [**Diagrama generală a proiectului**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) curinde diagrama de clase a proiectului. Aceasta surprinde relațiile statice din sistemul software dezvoltat. Prin intermediul ei se pot observa clasele definite, relațiile dintre clase, interfețele sau vizibilitatea membrilor. 
 
+Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Contributii).
+
 ## Diagramele structurale 
 
 🔹 [**Diagrama de pachete**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Package-Diagram) -> Udrea Robert George
@@ -26,6 +28,14 @@
 🔸 [**Diagrama de secventă**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Sequence-Diagram) -> Ghita Darius Filip
 * arată cum interacționează componentele între ele într-o anumită ordine de-a lungul timpului
 * ilustrează fluxul logic al scenariului de adăugare a unei plante în colecția digitală, punând în evidentă interacțiunea dintre Backend, Frontend, Firebase, Pl@ntAPI, OpenAI API și Database
+
+## Design Patterns
+✨ În cadrul dezvoltării software a proiectului BotanicBuddy am utilizat diverse [**design patterns**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Design-Patterns) prezentate în detaliu în documentul atașat. Printre acestea se numără următoarele:  
+* **Builder Pattern** - permite crearea de obiecte complexe pas cu pas 
+* **Singleton Pattern** - garantează că o clasă va avea o singură instanță
+* **Factory Pattern** - permite instanțierea unui obiect fără a specifica exact clasa ce trebuie creată
+* **Template Method Pattern** - o clasă definește o metodă schelet cu pași generali ai unui algoritm, anumite detalii de implementare fiind lăsate în baza subclaselor
+* **Dependency Injection** - obiectele nu sunt create direct în cadrul clasei, ci sunt injectate de către o sursă externă
 
 ## Alte tipuri de diagrame
 
