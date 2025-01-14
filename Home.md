@@ -1,4 +1,4 @@
-**Welcome to Botanic Buddy wiki!**
+🌱 **Welcome to Botanic Buddy wiki!**
 
 Aplicația web de îngrijire a plantelor este destinată utilizatorilor care doresc să își gestioneze și să îngrijească eficient plantele din grădină sau din apartament. Aceasta permite utilizatorilor să își creeze un profil personalizat, unde pot adăuga plantele lor prin încărcarea unei poze. Odată ce imaginea este încărcată, aplicația detectează automat tipul plantei. După identificarea plantei, informațiile referitoare la îngrijirea acesteia (cum ar fi frecvența udării, tipul de sol necesar și nivelul de lumină recomandat) sunt generate pe baza numelui plantei identificat.
 
