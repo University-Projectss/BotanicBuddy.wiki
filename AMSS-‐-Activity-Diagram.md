@@ -2,16 +2,16 @@
 
 💡 Diagrama ilustrata in imaginea de mai jos pune in evidenta fluxul de oferire de recompense in funcție de acțiunile de îngrijire a plantelor. 
 
- 1. Sistemul 'Update Plant': cuprinde acțiunile de înregistrare și gestionare a activității efectuate în scopul îngrijirii plantei (udarea plantei sau schimbarea solului); in plus, acesta tratează si cazul în care utilizatorul dorește arhivarea plantei 
+ 1. Sistemul '**Update Plant**': cuprinde acțiunile de înregistrare și gestionare a activității efectuate în scopul îngrijirii plantei (udarea plantei sau schimbarea solului); in plus, acesta tratează si cazul în care utilizatorul dorește arhivarea plantei 
  
-2. Sistemul 'Update Care History': înregistrează în sistem noua acțiune de îngrijire a plantei pentru a tine evidenta activității utilizatorului 
+2. Sistemul '**Update Care History**': înregistrează în sistem noua acțiune de îngrijire a plantei pentru a tine evidenta activității utilizatorului 
 
-3. Sistemul 'Manage User Rewards': implementează întreaga logica de oferire de recompense, menținând evidenta tuturor interacțiunilor utilizatorului cu plantele sale; in momentul în care este găsită o noua recompensa disponibila pe baza activităților specifice înregistrate, aceasta este alocata imediat utilizatorului
+3. Sistemul '**Manage User Rewards**': implementează întreaga logica de oferire de recompense, menținând evidenta tuturor interacțiunilor utilizatorului cu plantele sale; in momentul în care este găsită o noua recompensa disponibila pe baza activităților specifice înregistrate, aceasta este alocata imediat utilizatorului
 
 In cadrul compunerii diagramei se observa: 
 - activități: Create and saved new care historia registration with specific action tape 
-- elemente de decizie: <<decisionInput>> Plant is found 
-- preconditii: <<localPrecondition>> ActionType is valid
+- elemente de decizie: <decisionInput> Plant is found 
+- preconditii: <localPrecondition> ActionType is valid
 
 ![image](https://github.com/user-attachments/assets/4cd753e9-64d4-4f8c-a7ce-8b78c903e0a9)
 
