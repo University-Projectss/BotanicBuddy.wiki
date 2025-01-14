@@ -37,10 +37,12 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 
 ## Design Patterns
 ✨ În cadrul dezvoltării software a proiectului BotanicBuddy am utilizat diverse [**design patterns**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Design-Patterns) prezentate în detaliu în documentul atașat. Printre acestea se numără următoarele:  
-* **Builder Pattern** - permite crearea de obiecte complexe pas cu pas 
-* **Singleton Pattern** - garantează că o clasă va avea o singură instanță
+* **Singleton Pattern** - garantează că o clasă va avea o singură instanță   
+* **Builder Pattern* - permite crearea de obiecte complexe pas cu pas
 * **Factory Pattern** - permite instanțierea unui obiect fără a specifica exact clasa ce trebuie creată
+* **Strategy Pattern** - permite alegerea dinamică a algoritmilor pentru sarcini precum recomandări sau recompense
 * **Template Method Pattern** - o clasă definește o metodă schelet cu pași generali ai unui algoritm, anumite detalii de implementare fiind lăsate în baza subclaselor
+* **Observer Pattern** - notifică automat utilizatorii despre evenimente importante, precum alertele meteo
 * **Dependency Injection** - obiectele nu sunt create direct în cadrul clasei, ci sunt injectate de către o sursă externă
 
 ## Alte tipuri de diagrame
