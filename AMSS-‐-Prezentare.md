@@ -29,7 +29,7 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 * arată cum interacționează componentele între ele într-o anumită ordine de-a lungul timpului
 * ilustrează fluxul logic al scenariului de adăugare a unei plante în colecția digitală, punând în evidentă interacțiunea dintre Backend, Frontend, Firebase, Pl@ntAPI, OpenAI API și Database
 
-🔸 [**Diagrama de activitate**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram) -> Enescu Irina Stefania
+🔸 [**Diagrama de activitate**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram) -> Enescu Irina Stefania & Panait Ana-Maria
 
 ## Design Patterns
 ✨ În cadrul dezvoltării software a proiectului BotanicBuddy am utilizat diverse [**design patterns**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Design-Patterns) prezentate în detaliu în documentul atașat. Printre acestea se numără următoarele:  
