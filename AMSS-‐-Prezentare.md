@@ -23,6 +23,10 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 * reprezenta instanțele specifice ale claselor, împreună cu stările și relațiile lor la un moment dat
 * diagrama configurata reprezinta sistemul de transmitere al alertelor meteo 
 
+🔹 [**Diagrama de implementare**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Object-Diagram) -> Ghita Darius 
+* reprezenta instanțele specifice ale claselor, împreună cu stările și relațiile lor la un moment dat
+* diagrama configurata reprezinta sistemul de transmitere al alertelor meteo 
+
 ## Diagramele comportamentale
 
 🔸 [**Diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) -> Udrea Robert George
