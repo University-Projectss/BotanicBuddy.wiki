@@ -19,6 +19,10 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 🔹 [**Diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) -> Enescu Irina Stefania
 * proiecteaza relațiile dintre tabele și modul în care datele sunt organizate în programul software
 
+🔹 [**Diagrama de obiect**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Object-Diagram) -> Panait Ana-Maria
+* reprezenta instanțele specifice ale claselor, împreună cu stările și relațiile lor la un moment dat
+
+
 ## Diagramele comportamentale
 
 🔸 [**Diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) -> Udrea Robert George
