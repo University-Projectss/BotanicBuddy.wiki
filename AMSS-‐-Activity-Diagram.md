@@ -13,19 +13,19 @@ Procesul începe cu stabilirea conexiunii WebSocket de către frontend. După ce
 3. Backend primește mesajul:
 - Backend-ul primește mesajul.
 - Apoi, backend-ul construiește o cerere pentru API-ul OpenAI și o trimite.
-Realizarea cererii către OpenAI API:
+4. Realizarea cererii către OpenAI API:
 
-Backend-ul face cererea către OpenAI API și procesează răspunsul primit.
-Trimiterea răspunsului către frontend:
+- Backend-ul face cererea către OpenAI API și procesează răspunsul primit.
+5. Trimiterea răspunsului către frontend:
 
-După ce backend-ul primește răspunsul de la OpenAI, acesta trimite răspunsul procesat și formatat înapoi către frontend.
-Vizualizarea răspunsului:
+- După ce backend-ul primește răspunsul de la OpenAI, acesta trimite răspunsul procesat și formatat înapoi către frontend.
+6. Vizualizarea răspunsului:
 
-Frontend-ul primește mesajul și actualizează UI-ul pentru a afișa răspunsul utilizatorului.
-Trimiterea unui alt mesaj:
+- Frontend-ul primește mesajul și actualizează UI-ul pentru a afișa răspunsul utilizatorului.
+7. Trimiterea unui alt mesaj:
 
-Procesul se repetă, permițând utilizatorului să continue să pună întrebări.
-Închiderea sesiunii:
+- Procesul se repetă, permițând utilizatorului să continue să pună întrebări.
+8. Închiderea sesiunii:
 
-Utilizatorul poate încheia sesiunea, iar conexiunea WebSocket este închisă.
+- Utilizatorul poate încheia sesiunea, iar conexiunea WebSocket este închisă.
 
