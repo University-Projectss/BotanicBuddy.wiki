@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/4dab3c5f-6f0a-491a-82c3-c5b046548cae)
 
-🗂️ [**Diagrama generală a proiectului**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) curinde diagrama de clase a proiectului. Aceasta surprinde relațiile statice din sistemul software dezvoltat. Prin intermediul ei se pot observa clasele definite, relațiile dintre clase, interfețele sau vizibilitatea membrilor. 
+🗂️ [**Diagrama generală a proiectului**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Class-Diagram) cuprinde diagrama de clase a proiectului. Aceasta surprinde relațiile statice din sistemul software dezvoltat. Prin intermediul ei se pot observa clasele definite, relațiile dintre clase, interfețele sau vizibilitatea membrilor. 
 
 Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Contributii).
 
