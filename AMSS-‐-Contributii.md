@@ -9,8 +9,8 @@
 * diagrama comportamentala: [**diagrama de secventă**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Sequence-Diagram)
 
 👩‍💻 Panait Ana-Maria 
-* diagrama structurală:
-* diagrama comportamentala: 
+* diagrama structurală: [**diagrama de obiect**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Object-Diagram)
+* diagrama comportamentala: [**diagrama de activitate - chatbot**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram)
 
 👨‍💻 Udrea Robert George 
 * diagrama structurală: [**diagrama de pachete**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Package-Diagram)
