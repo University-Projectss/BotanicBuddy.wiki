@@ -10,8 +10,8 @@
 
 In cadrul compunerii diagramei se observa: 
 - activități: Create and saved new care historia registration with specific action tape 
-- elemente de decizie: <decisionInput> Plant is found 
-- preconditii: <localPrecondition> ActionType is valid
+- elemente de decizie: `<<decisionInput>>` Plant is found 
+- preconditii: `<<localPrecondition>>` ActionType is valid
 
 ![image](https://github.com/user-attachments/assets/4cd753e9-64d4-4f8c-a7ce-8b78c903e0a9)
 
