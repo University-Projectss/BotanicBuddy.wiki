@@ -21,7 +21,7 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 
 🔹 [**Diagrama de obiect**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Object-Diagram) -> Panait Ana-Maria
 * reprezenta instanțele specifice ale claselor, împreună cu stările și relațiile lor la un moment dat
-
+* diagrama configurata reprezinta sistemul de transmitere al alertelor meteo 
 
 ## Diagramele comportamentale
 
@@ -34,6 +34,9 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 * ilustrează fluxul logic al scenariului de adăugare a unei plante în colecția digitală, punând în evidentă interacțiunea dintre Backend, Frontend, Firebase, Pl@ntAPI, OpenAI API și Database
 
 🔸 [**Diagrama de activitate**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram) -> Enescu Irina Stefania & Panait Ana-Maria
+* diagramele de activitate modelează fluxul de activități din sistemul software 
+* prima diagrama ilustreaza în mod detaliat sistemul de oferire de recompense digitale
+* a doua diagrama aduce în prim plan secventa de evenimente și interacțiuni din cadrul unei sesiuni de conversație cu ChatBot-ul integrat
 
 ## Design Patterns
 ✨ În cadrul dezvoltării software a proiectului BotanicBuddy am utilizat diverse [**design patterns**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Design-Patterns) prezentate în detaliu în documentul atașat. Printre acestea se numără următoarele:  
