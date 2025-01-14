@@ -25,6 +25,7 @@
 * implementarea sistemului de autentificare al utilizatorilor (backend)
 * dezvoltarea functionalitatii de adaugare a plantelor in profil (backend)
 * implementarea unui serviciu automat de trimitere a notificarilor de ingrijire a plantelor (backend)
+* integrarea cu serviciul de trimitere de email-uri prin intermediul SendGrid API (backend)
 * implementarea unui endpoint de expunere a plantelor inregistrate de utilizator in forma paginabila (backend)
 * dezvoltarea unui endpoint de expunere a detaliilor fiecarei plante, inclusiv istoricul si detaliile de ingrijire (backend)
 * dezvoltarea sistemului de gestionare si contorizare a ingrijirii plantelor (backend)
@@ -33,10 +34,12 @@
 🛠️ Ghita Darius Filip
 * implementarea paginii de expunere a istoricului de ingrijire a plantelor (frontend)
 * dezvoltarea sistemului de gestionare a ingrijirii plantelor (frontend)
-* implementarea sistemului si a paginii specifice de arhivare a plantelor (frontend)
+* implementarea sistemului de arhivare a plantelor (frontend)
+* implementarea unei vizualizari specifice pentru arhivarea plantelor (frontend)
 * dezvoltarea functionalitatii de stergere a contului de utilizator (frontend)
 
 🛠️ Panait Ana-Maria 
+* dezvoltarea functionalitatii de creare a profilului personal de utilizator (backend)
 * integrarea sistemului OpenAI pentru generarea recomandarilor de ingrjire a plantelor (backend)
 * integrarea sistemului de colectare de date meteo in timp real (backend)
 * dezvoltarea sistemului de ChatBot integrat (frontend + backend)
@@ -48,5 +51,6 @@
 * crearea paginii de creare cont de utilizator, respectiv logare (frontend)
 * implementarea sistemului de autentificare al utilizatorilor (frontend)
 * implementarea paginii principale de expunere a plantelor inregistate in profil (frontend)
+* dezvoltarea paginii ce expune detaliile plantei si recomandarile de ingrijire (frontend)
 * dezvoltarea paginii destinate postarilor despre plante (frontend)
 * dezvoltarea functionalitatii si paginii de adaugare si apreciere a postarilor (frontend)
