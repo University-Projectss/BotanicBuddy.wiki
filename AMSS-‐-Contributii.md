@@ -5,7 +5,7 @@
 * diagrama comportamentala: [**diagrama de activitate - sistemul de recompense virtuale**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram)
 
 👨‍💻 Ghita Darius Filip
-* diagrama structurală: 
+* diagrama structurală:  [**diagrama de deployment**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Deployment-Diagram)
 * diagrama comportamentala: [**diagrama de secventă**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Sequence-Diagram)
 
 👩‍💻 Panait Ana-Maria 
