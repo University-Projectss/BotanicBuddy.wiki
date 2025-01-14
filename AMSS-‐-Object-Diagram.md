@@ -1,5 +1,5 @@
 
-❓️Diagrama de obiect este utilizată pentru a reprezenta instanțele specifice ale claselor, împreună cu stările și relațiile lor la un moment dat
+❓️ Diagrama de obiect este utilizată pentru a reprezenta instanțele specifice ale claselor, împreună cu stările și relațiile lor la un moment dat
 
 💡 Această diagramă de obiect reprezintă relațiile dintre utilizator, plantele sale, notificările pentru udare, alertele meteo și prognoza meteo. Este un exemplu concret al modului în care aplicația gestionează aceste entități pentru a ajuta utilizatorii să-și îngrijească plantele:
 - Utilizatorul are asociate două plante și beneficiază de prognoza meteo personalizată și notificări pentru udare și alerte meteo.
