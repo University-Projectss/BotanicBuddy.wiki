@@ -1,4 +1,4 @@
-❓️ Diagrama de activitate este utilizată în cadrul modelării proceselor și fluxurilor de activități într-un sistem software. 
+❓️ `Diagrama de activitate` este utilizată în cadrul modelării proceselor și fluxurilor de activități într-un sistem software. 
 
 💡 Diagrama ilustrata in imaginea de mai jos pune in evidenta fluxul de oferire de recompense in funcție de acțiunile de îngrijire a plantelor. 
 
