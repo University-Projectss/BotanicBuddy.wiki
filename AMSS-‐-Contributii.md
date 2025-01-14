@@ -2,7 +2,7 @@
 
 👩‍💻 Enescu Irina Stefania 
 * diagrama structurală: [**diagrama de componente**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Component-Diagram), [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) și [**diagramele de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram)
-* diagrama comportamentala: 
+* diagrama comportamentala: [**diagrama de activitate**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram)
 
 👨‍💻 Ghita Darius Filip
 * diagrama structurală: 
