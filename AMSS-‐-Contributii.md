@@ -3,6 +3,7 @@
 👩‍💻 Enescu Irina Stefania 
 * diagrama structurală: [**diagrama de componente**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Component-Diagram), [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) și [**diagramele de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram)
 * diagrama comportamentala: [**diagrama de activitate - sistemul de recompense virtuale**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram)
+* alt tip de diagrama: [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram)
 
 👨‍💻 Ghita Darius Filip
 * diagrama structurală:  [**diagrama de deployment**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Deployment-Diagram)
@@ -30,6 +31,7 @@
 * dezvoltarea unui endpoint de expunere a detaliilor fiecarei plante, inclusiv istoricul si detaliile de ingrijire (backend)
 * dezvoltarea sistemului de gestionare si contorizare a ingrijirii plantelor (backend)
 * implementarea sistemului de arhivare a plantelor (backend)
+* implementarea sistemului de oferire si gestionare de recompense (backend)
 
 🛠️ Ghita Darius Filip
 * implementarea paginii de expunere a istoricului de ingrijire a plantelor (frontend)
@@ -37,6 +39,8 @@
 * implementarea sistemului de arhivare a plantelor (frontend)
 * implementarea unei vizualizari specifice pentru arhivarea plantelor (frontend)
 * dezvoltarea functionalitatii de stergere a contului de utilizator (frontend)
+* fixarea bug-urilor descoperite in urma testarii 
+* implementarea sistemului de activare si dezactivare a functiei de trimitere alerte meteo
 
 🛠️ Panait Ana-Maria 
 * dezvoltarea functionalitatii de creare a profilului personal de utilizator (backend)
@@ -53,4 +57,5 @@
 * implementarea paginii principale de expunere a plantelor inregistate in profil (frontend)
 * dezvoltarea paginii ce expune detaliile plantei si recomandarile de ingrijire (frontend)
 * dezvoltarea paginii destinate postarilor despre plante (frontend)
+* dezvoltarea paginii de afisare de recompense virtuale (frontend)
 * dezvoltarea functionalitatii si paginii de adaugare si apreciere a postarilor (frontend)
