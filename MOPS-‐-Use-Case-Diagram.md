@@ -1,6 +1,6 @@
-❓ Diagrama de cazuri de utilizare reprezinta interactiunea dintre **actori** si **functionalitatile** aplicatiei, punand in evidență toate operațiunile pe care un utilizator le poate face în cadrul aplicației.
+❓ `Diagrama de cazuri de utilizare` reprezinta interactiunea dintre **actori** si **functionalitatile** aplicatiei, punand in evidență toate operațiunile pe care un utilizator le poate face în cadrul aplicației.
 
-💡 Printre actori se numara utilizatorii aplicației (user, admin) si serviciile externe. Acestea cuprind integrările cu serviciile externe: 
+💡 Printre actori se numara utilizatorii aplicației (user, admin) si serviciile externe: 
 * **OpenAI API** - utilizat pentru dezvoltarea unui ChatBot integrat si furnizarea recomandarilor personalizate de îngrijire a plantelor 
 * **Sendgrid API** - utilizat pentru trimiterea de emailuride tip alertare sau reminder 
 * **Weather API** - utilizat pentru colectarea datelor meteo locale pentru dezvoltarea sistemului de alertarr meteo
