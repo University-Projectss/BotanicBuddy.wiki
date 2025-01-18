@@ -1,15 +1,15 @@
-Subiectele abordate in fiecare meeting:
+📝 Subiectele abordate in fiecare meeting:
 1. **Sprint Planning** - preluare si alocare user stories in functie de prioritate, disponibilitate si estimare 
 2. **Sprint Review** - colectarea de feedback pe baza progresului proiectului
 3. **Sprint Retrospective** - reflectare asupra sprint-ului pentru a imbunatati dinamica echipei
 
 ***
 
-### Sprint 1 (4 noiembrie - 17 noiembrie)
+### 📌 Sprint 1 (4 noiembrie - 17 noiembrie)
 
 ***
 
-**Sprint Planning - 4 noiembrie**
+**🔹 Sprint Planning - 4 noiembrie**
 
 | User Story | Dezvoltatori |
 |:-------------------|:--------|
@@ -22,7 +22,7 @@ User Stories preluate din Sprint-ul anterior:
 
 Alte observatii: dezvoltarea frontend va incepe din a doua saptamana a Sprint-ului
 
-**Sprint Review - 17 noiembrie**
+**🔹 Sprint Review - 17 noiembrie**
 
 | User Story | Finalizare |
 |:-------------------|:--------|
@@ -30,7 +30,7 @@ Alte observatii: dezvoltarea frontend va incepe din a doua saptamana a Sprint-ul
 | Adaugarea plantelor in profil prin intermediul fotografiilor | 100% |
 | Recunoasterea automata a plantei incarcate de utilizator| 100% |
 
-**Sprint Retrospective - 17 noiembrie**
+**🔹 Sprint Retrospective - 17 noiembrie**
 
 - Ce a mers bine: buna organizare, atingerea obiectivelor stabilite initial
 
@@ -40,11 +40,11 @@ Alte observatii: dezvoltarea frontend va incepe din a doua saptamana a Sprint-ul
 
 ***
 
-### Sprint 2 (18 noiembrie - 2 decembrie)
+### 📌 Sprint 2 (18 noiembrie - 2 decembrie)
 
 ***
 
-**Sprint Planning - 18 noiembrie**
+**🔹 Sprint Planning - 18 noiembrie**
 
 | User Story | Dezvoltatori |
 |:-------------------|:--------|
@@ -57,7 +57,7 @@ User Stories preluate din Sprint-ul anterior:
 
 Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizarea diagramelor)
 
-**Sprint Review -  1 decembrie**
+**🔹 Sprint Review -  1 decembrie**
 
 | User Story | Finalizare |
 |:-------------------|:--------|
@@ -65,7 +65,7 @@ Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizare
 | Accesarea unor recomandari de ingrijire a plantelor | 100% |
 | Trimiterea notificarilor despre ingrijirea plantelor | 100% |
 
-**Sprint Retrospective - 1 decembrie**
+**🔹 Sprint Retrospective - 1 decembrie**
 
 - Ce a mers bine: atingerea obiectivelor stabilite initial, comunicare mai buna intre dezvoltarea backend si frontend
 
@@ -75,11 +75,11 @@ Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizare
 
 ***
 
-### Sprint 3 (2 decembrie - 16 decembrie)
+### 📌 Sprint 3 (2 decembrie - 16 decembrie)
 
 ***
 
-**Sprint Planning - 2 decembrie**
+**🔹 Sprint Planning - 2 decembrie**
 
 | User Story | Dezvoltatori |
 |:-------------------|:--------|
