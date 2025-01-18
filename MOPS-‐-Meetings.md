@@ -149,8 +149,6 @@ Alte observatii: trebuie sa ne apropiem de finalizarea proiectului, incepem pune
 
 ***
 
-***
-
 ### 📌 Sprint 5 (6 ianuarie - 20 ianuarie)
 
 ***
