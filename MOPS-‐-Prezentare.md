@@ -21,7 +21,7 @@ User Story-urile proiectului sunt rafinate si estimate, putand fi vizualizate [*
 - numarul sprintului in care a fost implementat (Sprint1, Sprint2, Sprint3 etc.)
 - data de inceput si sfarsit a implementarii  
 
-### **Echipa de dezvoltare a proiectului**
+## **Echipa de dezvoltare a proiectului**
 
 * 👩‍💻 Enescu Irina Stefania - Product Owner & Backend Developer 
 * 👨‍💻 Ghita Darius Filip - Frontend Developer 
@@ -30,7 +30,15 @@ User Story-urile proiectului sunt rafinate si estimate, putand fi vizualizate [*
 
 Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Contributii). 
 
-### **Diagramele proiectului**
+📞 In ceea ce priveste organizarea echipei, in prima zi a sprint-ului am tinut sedinta de **Sprint Planning**. Raportul zilnic al proiectului a fost comunicat pe grupurile echipei, grupul de WhatsApp si grupul de Discord, principalele impedimente aparute discutandu-se imediat. Implementarea fiecărui User Story a fost prezentată și validată sau invalidată de către Product Owner la finalul sprint-ului in **Review Meeting**. Tot în ultima zi am tinut și o foarte scurtă **Retrospective Meeting**. 
+
+👉 Subiectele abordate in fiecare meeting sunt detaliate [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Meetings). 
+
+👥 In ceea ce consta modul de lucru, am utilizat tehnica **Pair Programming** pentru a ne acomoda cu tehnologiile proiectului. Intrucat nu toti colegii erau familiarizati cu Java, SpringBoot sau React, am organizat sedinte de knowledge sharing pe frontend, respectiv backend, codand impreuna. 
+
+- **avantajele si dezavantajele Pair Programming** față de programarea individuală
+
+## **Diagramele proiectului**
 
 🔸 [**Diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) ilustreaza interactiunea dintre actori si functionalitatile aplicatiei, punand in evidență toate operațiunile pe care un utilizator le poate face în cadrul aplicației. 
 
@@ -40,21 +48,11 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 
 🔸 Pentru o buna gestionare a dezvoltarii proiectului am definit si [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram) a proiectului, diagramă ce ilustrează programarea activităților și progresul acestora în timpul dezvoltării software.
 
+## **Testarea proiectului**
 
-5. Se completeaza **Sprint Backlog** in [**Planning Meeting**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Meetings) (care are loc in prima zi a Sprint-ului). În mod normal, Sprint Backlog nu va cuprinde toate User Stories din Project Backlog, din contră, având în vedere durata redusă a sprint-ului și dimensiunea echipei, este de așteptat ca doar o parte din ele să poată fi incluse în Sprint Backlog, selecția fiind făcută în funcție de estimarea efortului și priorități (Dezvoltatori, Scrum Master, Product Owner) 
-
-9. Să se implementeze User Stories:  
-- aproximativ jumătate dintre acestea folosind metoda **Test-Driven Development**, iar restul in mod traditional, însă folosind tehnica **Pair Programming** 
-- să se descrie procesul şi evoluţia testelor
-- să se scrie **cazurile de testare** rezultate folosind un utilitar adecvat (de exemplu JUnit pentru limbajul Java)  
-- să se stabileasca **nivelul de acoperire** realizat de fiecare dintre seturile de teste folosind un utilitar de **code coverage**
-- să se comenteze **avantajele si dezavantajele Test-Driven Development** față de dezvoltarea tradiționala 
-- să se comenteze **avantajele si dezavantajele Pair Programming** față de programarea individuală
-
-11. In fiecare zi din Sprint va avea loc **Sprint Daily Standup Meetings**, iar raportul proiectului va consemna principalele impedimente apărute (Scrum Master, Dezvoltatori, Product Owner) 
-
-12. Implementarea fiecărui User Story va fi prezentată și validată sau invalidată de către Product Owner în [**Review Meeting**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Meetings), care va avea loc in ultima zi a Sprint-ului. Tot în ultima zi va avea loc și o foarte scurtă (maxim 20 minute) [**Retrospective Meeting**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Meetings) (Scrum Master, Dezvoltatori, Product Owner) 
-
-13. Pentru comunicare intre membrii echipei se va folosi Slack sau Discord (Scrum Master, Dezvoltatori, Product Owner) 
-
-14. Să se precizeze ca procentaj, la sfârșitul raportului, **contribuția** fiecărui membru al echipei la realizarea proiectului (Scrum Master, Dezvoltatori, Product Owner) 
+📌 Testarea proiectului a reprezentat un pas esential in dezvoltarea acestuia. In urmatorul document se pot gasi informatii referitoare la:
+- implementarea codului cu metoda **Test-Driven Development**
+- **procesul şi evoluţia** testelor
+- **cazurile de testare** rezultate folosind un utilitar adecvat (Unit pentru limbajul Java)  
+- **nivelul de acoperire** realizat de fiecare dintre seturile de teste folosind un utilitar de **code coverage**
+- **avantajele si dezavantajele Test-Driven Development** față de dezvoltarea tradiționala 
