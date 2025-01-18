@@ -1,6 +1,6 @@
 ## Test-Driven Development 
 
-❓ Metoda `Test-Driven Development` (TDD) este o tehnică de dezvoltare software care implică scrierea testelor automate înainte de a scrie codul funcțional. Este o practică esențială în dezvoltarea software ce promovează crearea unui cod de calitate mai bună.
+❓ Metoda `Test-Driven Development` (TDD) este o tehnică de dezvoltare software care implică scrierea testelor automate înainte de a scrie codul funcțional. Este o practică esențială ce promovează crearea unui cod de calitate mai bună.
 
 | **Avantaje**| **Dezavantaje**|
 |:-------------------|:--------|
@@ -11,7 +11,7 @@
 
 ## Teste unitare
 
-❓ `Testele unitare` verifică funcționarea corectă a celei mai mici unități de cod, de obicei o funcție sau o metodă, în izolare. Cele mai multe teste unitare au fost scrise pentru componentele de tip `Service`, acestea cuprinzand intreaga logica a aplicatiei. 
+❓ `Testele unitare` verifică funcționarea corectă a celei mai mici unități de cod, de obicei o funcție sau o metodă, în izolare. Cele mai multe teste unitare au fost scrise pentru componentele de tip `Service` ale proiectului, acestea cuprinzand intreaga logica a aplicatiei. 
 
 ## Teste de integrare
 
