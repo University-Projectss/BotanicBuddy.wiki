@@ -110,7 +110,7 @@ Alte observatii: avem de dezvoltat functionalitati complexe care necesita mai mu
 
 ***
 
-### 📌 Sprint 6 (16 decembrie - 6 ianuarie)
+### 📌 Sprint 4 (16 decembrie - 6 ianuarie)
 
 ***
 
@@ -146,6 +146,43 @@ Alte observatii: trebuie sa ne apropiem de finalizarea proiectului, incepem pune
 - Ce nu a mers bine: totul a mers bine
 
 - Ce masuri luam: nu este cazul
+
+***
+
+***
+
+### 📌 Sprint 5 (6 ianuarie - 20 ianuarie)
+
+***
+
+**🔹 Sprint Planning - 6 ianuarie**
+
+| User Story | Dezvoltatori |
+|:-------------------|:--------|
+| Stergerea contului de utilizator | Darius, Ana |
+| Vizualizarea progresului si a performantelor atinse | Irina, Robert |
+| Arhivarea plantelor inregistrate in profil | Irina, Darius |
+
+User Stories preluate din Sprint-ul anterior: 
+- nu este cazul, au fost dezvoltate in totalitate
+
+Alte observatii: in prima saptamana trebuie sa finalizam dezvoltarile astfel incat in a doua saptamana sa ne focusam pe testarea functionalitatilor si pe documentatia proiectului
+
+**🔹 Sprint Review -  19 ianuarie**
+
+| User Story | Finalizare |
+|:-------------------|:--------|
+| Stergerea contului de utilizator | 100% |
+| Vizualizarea progresului si a performantelor atinse | 100% |
+| Arhivarea plantelor inregistrate in profil | 100% |
+
+**🔹 Sprint Retrospective - 19 ianuarie**
+
+- Ce a mers bine: am reusit sa finalizam proiectul la timp, implementand toate functionalitatile pe care ni le am propus
+
+- Ce nu a mers bine: am gasit cateva bug-uri, insa le-am rezolvat imediat 
+
+- Ce masuri luam: nu este cazul, proiectul a fost finalizat cu succes 
 
 ***
 
