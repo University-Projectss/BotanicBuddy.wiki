@@ -21,6 +21,16 @@ User Story-urile proiectului sunt rafinate si estimate, putand fi vizualizate [*
 - numarul sprintului in care a fost implementat (Sprint1, Sprint2, Sprint3 etc.)
 - data de inceput si sfarsit a implementarii  
 
+## **Diagramele proiectului**
+
+🔸 [**Diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) ilustreaza interactiunea dintre actori si functionalitatile aplicatiei, punand in evidență toate operațiunile pe care un utilizator le poate face în cadrul aplicației. 
+
+🔸 [**Diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) proiecteaza relațiile dintre tabele și modul în care datele sunt organizate în programul software. 
+
+🔸 Fluxul de funcționare a aplicației BotanicBuddy poate fi urmărit în cadrul [**diagramelor de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram), acestea pezentând în ansamblu întreaga soluție dezvoltată. 
+
+🔸 Pentru o buna gestionare a dezvoltarii proiectului am definit si [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram) a proiectului, diagramă ce ilustrează programarea activităților și progresul acestora în timpul dezvoltării software.
+
 ## **Echipa de dezvoltare a proiectului**
 
 * 👩‍💻 Enescu Irina Stefania - Product Owner & Backend Developer 
@@ -41,16 +51,6 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 |Invatare accelerata - prin schimbul de experiente am reusit sa invatam mai rapid noile tehnologii| Sincronizarea - fiind ocupati cu munca si facultatea, a fost greu sa gasim intervale disponibile pentru sedintele de programare |
 |Eficienta - am rezolvat mult mai rapid problemele aparute, intalnirile fiind mai eficiente decat explicatiile scrise | Ritm - ritmul de lucru difera in cadrul echipei, fapt ce a dus la senzatia de incetinire a productivitatii |
 |Eliminarea blocajelor - am deblocat mult mai rapid impedimentele aparute in timpul dezvoltarii task-urilor | Oboseala - explicatiile suplimentare au devenit utin obositoare in contextul in care dezvoltarea individuala a task-ului presupunea mai putin efort |
-
-## **Diagramele proiectului**
-
-🔸 [**Diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) ilustreaza interactiunea dintre actori si functionalitatile aplicatiei, punand in evidență toate operațiunile pe care un utilizator le poate face în cadrul aplicației. 
-
-🔸 [**Diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) proiecteaza relațiile dintre tabele și modul în care datele sunt organizate în programul software. 
-
-🔸 Fluxul de funcționare a aplicației BotanicBuddy poate fi urmărit în cadrul [**diagramelor de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram), acestea pezentând în ansamblu întreaga soluție dezvoltată. 
-
-🔸 Pentru o buna gestionare a dezvoltarii proiectului am definit si [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram) a proiectului, diagramă ce ilustrează programarea activităților și progresul acestora în timpul dezvoltării software.
 
 ## **Testarea proiectului**
 
