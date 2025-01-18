@@ -83,12 +83,69 @@ Alte observatii: trebuie sa ne focusam si pe documentatia proiectului (realizare
 
 | User Story | Dezvoltatori |
 |:-------------------|:--------|
-| Colectarea datelor meteo pentru recomandari de ingrijire a plantelor | Ana, Darius |
+| Colectarea datelor meteo pentru recomandari de ingrijire a plantelor | Ana, Robert|
 | Vizualizarea istoricului ingrijirii fiecarei plante | Irina, Darius |
-| Accesarea unui Chatbot pentru intrebari suplimentare | Ana, Robert |
+| Accesarea unui Chatbot pentru intrebari suplimentare | Ana|
 
 User Stories preluate din Sprint-ul anterior: 
 - nu este cazul, au fost dezvoltate toate functionalitatile propuse Sprint-ul anterior
 
 Alte observatii: avem de dezvoltat functionalitati complexe care necesita mai mult efort si timp
+
+**🔹 Sprint Review -  15 decembrie**
+
+| User Story | Finalizare |
+|:-------------------|:--------|
+| Colectarea datelor meteo pentru recomandari de ingrijire a plantelor | 100% |
+| Vizualizarea istoricului ingrijirii fiecarei plante | 50% |
+| Accesarea unui Chatbot pentru intrebari suplimentare | 100% |
+
+**🔹 Sprint Retrospective - 15 decembrie**
+
+- Ce a mers bine: am reusit sa implementam doua functionalitati mari ale aplicatiei, reusind sa integram cu succes serviciile externe 
+
+- Ce nu a mers bine: nu am reusit sa finalizam un task, am inceput dezvoltarea backend a sa 
+
+- Ce masuri luam: sprint-ul urmator o sa preluam si finalizam dezvoltarea task-ului restant
+
+***
+
+### 📌 Sprint 6 (16 decembrie - 6 ianuarie)
+
+***
+
+**🔹 Sprint Planning - 16 decembrie**
+
+| User Story | Dezvoltatori |
+|:-------------------|:--------|
+| Trimiterea de alerte meteo | Ana |
+| Vizualizarea istoricului ingrijirii fiecarei plante | Irina, Darius |
+| Obtinerea de insigne si recompense virtuale | Irina |
+| Crearea postarilor despre plante | Ana, Robert |
+| Vizualizarea postarilor despre plante cu paginare | Ana, Robert |
+
+User Stories preluate din Sprint-ul anterior: 
+- Vizualizarea istoricului ingrijirii fiecarei plante (50%)
+
+Alte observatii: trebuie sa ne apropiem de finalizarea proiectului, incepem punem accent pe testarea functionalitatilor, pe testarea integrala a aplicateiei si pe rezolvarea eventualelor bug-uri; am luat mai multe task-uri in sprint deoarece este un sprint de 3 saptamani, un sprint in care avem vacanta si putem sa ne focusam mai mult pe dezvoltare 
+
+**🔹 Sprint Review -  15 decembrie**
+
+| User Story | Finalizare |
+|:-------------------|:--------|
+| Trimiterea de alerte meteo | 100% |
+| Vizualizarea istoricului ingrijirii fiecarei plante | 100% |
+| Obtinerea de insigne si recompense virtuale | 100% |
+| Crearea postarilor despre plante | 100% |
+| Vizualizarea postarilor despre plante cu paginare | 100% |
+
+**🔹 Sprint Retrospective - 15 decembrie**
+
+- Ce a mers bine: am reusit sa implementam tot ce ne-am propus, incepand sa lucram si la task-urile de sprint-ul viitor 
+
+- Ce nu a mers bine: totul a mers bine
+
+- Ce masuri luam: nu este cazul
+
+***
 
