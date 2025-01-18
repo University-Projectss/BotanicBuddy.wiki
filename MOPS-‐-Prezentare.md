@@ -36,7 +36,11 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 
 👥 In ceea ce consta modul de lucru, am utilizat tehnica **Pair Programming** pentru a ne acomoda cu tehnologiile proiectului. Intrucat nu toti colegii erau familiarizati cu Java, SpringBoot sau React, am organizat sedinte de knowledge sharing pe frontend, respectiv backend, codand impreuna. 
 
-- **avantajele si dezavantajele Pair Programming** față de programarea individuală
+| **Avantaje**| **Dezavantaje**|
+|:-------------------|:--------|
+|Invatare accelerata - prin schimbul de experiente am reusit sa invatam mai rapid noile tehnologii| Sincronizarea - fiind ocupati cu munca si facultatea, a fost greu sa gasim intervale disponibile pentru sedintele de programare |
+|Eficienta - am rezolvat mult mai rapid problemele aparute, intalnirile fiind mai eficiente decat explicatiile scrise | Ritm - ritmul de lucru difera in cadrul echipei, fapt ce a dus la senzatia de incetinire a productivitatii |
+|Eliminarea blocajelor - am deblocat mult mai rapid impedimentele aparute in timpul dezvoltarii task-urilor | Oboseala - explicatiile suplimentare au devenit utin obositoare in contextul in care dezvoltarea individuala a task-ului presupunea mai putin efort |
 
 ## **Diagramele proiectului**
 
