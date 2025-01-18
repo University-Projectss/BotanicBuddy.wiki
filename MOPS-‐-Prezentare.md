@@ -1,24 +1,47 @@
-Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei își va asuma rolul de Product Owner, ceilalți fiind Dezvoltatori. Dintre Dezvoltatori, unul iși va asuma simultan și rolul de Scrum Master. În echipă nu vor exista Testeri dedicați, testarea unitară fiind inclusă în procesul de implementare, iar testarea de acceptanță va fi făcută încrucișat (de către un alt Dezvoltator decât cel care a realizat implementarea). 
+📝 **Prezentarea textuală a cerințelor funcționale si non-funcționale** ale proiectului poate fi accesată in [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document). Vizualizarea de ansamblu a dezvoltării proiectului se rezumă la vizualizarea **User Story**-urilor definite pe baza Requirements Document. Acestea se pot accesa din [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1). 
 
-1. Se pornește de la un scenariu propriu care descrie cerințele sistemului ce urmează a fi dezvoltat - [**Requirements Document**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Requirements-document), acesta fiind însoțit de o Diagramă de Cazuri de Utilizare - [**Use Case Diagram**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) (Product Owner) 
+![image](https://github.com/user-attachments/assets/4dab3c5f-6f0a-491a-82c3-c5b046548cae)
 
-2. Din Requirements Document vor fi derivate [**User Stories**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-User-stories) inițiale. Cerințele sistemului vor fi alese astfel încât să rezulte cel puţin 15 User Stories (Product Owner) 
+User Story-urile sunt derivate din Requirements Document si ilustreaza cerintele sistemului. Acestea sunt rafinate astfel încât să satisfacă cele 6 criterii INVEST - Independent, Negotiable, Valuable to users or customers, Estimable, Small, Testable.
 
-3. User Stories de la punctul anterior vor fi rafinate astfel încât să satisfacă cele 6 criterii **INVEST** - Independent, Negotiable, Valuable to users or customers, Estimable, Small, Testable. Să se justifice modificările făcute. Fiecărei User Story i se va atribui o **prioritate**, care va fi justificată. User Stories rezultate vor alcătui [**Project Backlog**](https://github.com/orgs/University-Projectss/projects/1) (Product Owner, Dezvoltatori) 
+- **Independent**- user story-ul poate fi dezvoltat separat, fara sa fie dependent de altele 
+- **Negotiable**- user story-ul este deschis modificarilor si discutiilor
+- **Valuable**- user story-ul aduce valoare utilizatorului 
+- **Estimable**- user story-ul este suficient de clar si detaliat pentru a fi estimat in termeni de efort 
+- **Small**- user story-ul este suficient de mic pentru a fi realizat intr-un sprint, doua 
+- **Testable**- user story-ul este formulat concret astfel incat sa poata fi testat 
 
-4. Să se **estimeze** efortul (în story points) pentru fiecare User Story folosind Planning Poker și să se justifice estimarea (Dezvoltatori) 
+User Story-urile proiectului sunt rafinate si estimate, putand fi vizualizate [**aici**](https://github.com/orgs/University-Projectss/projects/1) alaturi de diverse detalii precum:
+- statusul in care acestea se regasesc (to do, in progress sau done)
+- descrierea concreta, detaliata
+- justificarea rafinarii pentru a satisface criteriile INVEST
+- estimarea si justificarea estimarii
+- prioritatea atribuita si justificarea acesteia (P0, P1 sau P2)
+- dimensiunea in functie de implementare (XS, S, M, L, XL)
+- numarul sprintului in care a fost implementat (Sprint1, Sprint2, Sprint3 etc.)
+- data de inceput si sfarsit a implementarii  
+
+### **Echipa de dezvoltare a poiectului**
+
+* 👩‍💻 Enescu Irina Stefania - Product Owner & Backend Developer 
+* 👨‍💻 Ghita Darius Filip - Frontend Developer 
+* 👩‍💻 Panait Ana-Maria - Scrum Master & Backend Developer 
+* 👨‍💻 Udrea Robert George - Frontend Developer 
+
+Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Contributii). 
+
+### **Diagramele proiectului**
+
+🔸 [**Diagrama cazurilor de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram) ilustreaza interactiunea dintre actori si functionalitatile aplicatiei, punand in evidență toate operațiunile pe care un utilizator le poate face în cadrul aplicației. 
+
+🔸 [**Diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) proiecteaza relațiile dintre tabele și modul în care datele sunt organizate în programul software. 
+
+🔸 Fluxul de funcționare a aplicației BotanicBuddy poate fi urmărit în cadrul [**diagramelor de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram), acestea pezentând în ansamblu întreaga soluție dezvoltată. 
+
+🔸 Pentru o buna gestionare a dezvoltarii proiectului am definit si [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram) a proiectului, diagramă ce ilustrează programarea activităților și progresul acestora în timpul dezvoltării software.
+
 
 5. Se completeaza **Sprint Backlog** in [**Planning Meeting**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Meetings) (care are loc in prima zi a Sprint-ului). În mod normal, Sprint Backlog nu va cuprinde toate User Stories din Project Backlog, din contră, având în vedere durata redusă a sprint-ului și dimensiunea echipei, este de așteptat ca doar o parte din ele să poată fi incluse în Sprint Backlog, selecția fiind făcută în funcție de estimarea efortului și priorități (Dezvoltatori, Scrum Master, Product Owner) 
-
-6. Se va folosi un **tool** pentru **project management** și **issue tracking** (Dezvoltatori, Scrum Master, Product Owner) 
-
-7. Se vor realiza urmatoarele diagrame (Scrum Master, Dezvoltatori) incluse în Project Backlog: 
-- [**diagrama de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram) a proiectului
-- [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-diagram) (Scrum Master, Dezvoltatori)
-
-8. Se vor realiza urmatoarele diagrame (Scrum Master, Dezvoltatori, Product Owner) incluse în Project Backlog:
-- [**diagrama UML de cazuri de utilizare**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Use-Case-Diagram)
-- [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram)
 
 9. Să se implementeze User Stories:  
 - aproximativ jumătate dintre acestea folosind metoda **Test-Driven Development**, iar restul in mod traditional, însă folosind tehnica **Pair Programming** 
@@ -27,8 +50,6 @@ Proiectul trebuie să fie complex și inovativ. Unul dintre membrii echipei îș
 - să se stabileasca **nivelul de acoperire** realizat de fiecare dintre seturile de teste folosind un utilitar de **code coverage**
 - să se comenteze **avantajele si dezavantajele Test-Driven Development** față de dezvoltarea tradiționala 
 - să se comenteze **avantajele si dezavantajele Pair Programming** față de programarea individuală
-
-10. Să se utilizeze un **sistem de control al versiunilor**, de exemplu SVN (Subversion), CVS (Concurrent Version System), **GIT**. Să se folosească o platformă (cu găzduire free) pentru repository-ul proiectului dezvoltat, să se instaleze şi utilizeze diferiți clienți pentru sistemul de control al versiunilor ales (de exemplu SmartSVN, TurtoiseSVN, Subclipse pentru Subversion) (Dezvoltatori, Scrum Master) 
 
 11. In fiecare zi din Sprint va avea loc **Sprint Daily Standup Meetings**, iar raportul proiectului va consemna principalele impedimente apărute (Scrum Master, Dezvoltatori, Product Owner) 
 
