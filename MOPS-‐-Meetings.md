@@ -102,7 +102,7 @@ Alte observatii: avem de dezvoltat functionalitati complexe care necesita mai mu
 
 **🔹 Sprint Retrospective - 15 decembrie**
 
-- Ce a mers bine: am reusit sa implementam doua functionalitati mari ale aplicatiei, reusind sa integram cu succes serviciile externe 
+- Ce a mers bine: am reusit sa implementam doua functionalitati mari ale aplicatiei, reusind sa integram serviciile externe 
 
 - Ce nu a mers bine: nu am reusit sa finalizam un task, am inceput dezvoltarea backend a sa 
 
