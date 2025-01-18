@@ -1,3 +1,5 @@
+❓ Fluxul de funcționare a aplicației BotanicBuddy poate fi urmărit în cadrul `diagramelor de workflow`, acestea pezentând în ansamblu întreaga soluție dezvoltată.
+
 ![image](https://github.com/user-attachments/assets/379422c5-9e6f-4e6f-9e9d-5e398cea5514)
 
 ***
