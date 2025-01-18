@@ -21,7 +21,7 @@ User Story-urile proiectului sunt rafinate si estimate, putand fi vizualizate [*
 - numarul sprintului in care a fost implementat (Sprint1, Sprint2, Sprint3 etc.)
 - data de inceput si sfarsit a implementarii  
 
-### **Echipa de dezvoltare a poiectului**
+### **Echipa de dezvoltare a proiectului**
 
 * 👩‍💻 Enescu Irina Stefania - Product Owner & Backend Developer 
 * 👨‍💻 Ghita Darius Filip - Frontend Developer 
