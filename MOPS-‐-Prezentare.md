@@ -54,7 +54,7 @@ Contribuțiile membrilor echipei sunt prezentate [aici](https://github.com/Unive
 
 ## **Testarea proiectului**
 
-📌 Testarea proiectului a reprezentat un pas esential in dezvoltarea acestuia. Aici se pot gasi informatii referitoare la:
+📌 Testarea proiectului a reprezentat un pas esential in dezvoltarea acestuia. [Aici](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Testare) se pot gasi informatii referitoare la:
 - implementarea codului cu metoda **Test-Driven Development**
 - **procesul şi evoluţia** testelor
 - **cazurile de testare** rezultate folosind un utilitar adecvat (Unit pentru limbajul Java)  
