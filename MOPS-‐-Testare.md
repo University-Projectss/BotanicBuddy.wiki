@@ -4,6 +4,13 @@
 
 În cadrul proiectului, au fost implementate teste folosind aceasta tehnica pentru [pagina de autentificare](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-frontend/src/test-helpers/TestProviders.tsx). 
 
+### Test-Driven Development vs. Dezvoltarea Tradițională
+| **Avantaje**| **Dezavantaje**|
+|:-------------------|:--------|
+|Cod mai bine testat și proiectat | Necesită o curbă de învățare mare|
+|Detectarea rapidă a bug-urilor | Poate fi mai lent pentru dezvoltarea inițială|
+|Documentare implicită prin teste | Uneori testele devin redundante sau complexe|
+
 ## Teste unitare
 
 ❓ `Testele unitare` verifică funcționarea corectă a celei mai mici unități de cod, de obicei o funcție sau o metodă, în izolare. Cele mai multe teste unitare au fost scrise pentru componentele de tip `Service` ale proiectului, acestea cuprinzand intreaga logica a aplicatiei. 
@@ -77,19 +84,7 @@ Cazurile de testare au fost implementate utilizând framework-ul `JUnit`, un uti
 - Testarea acordării unui reward unui utilizator specific.
 - Verificarea funcționalității de expirare a reward-urilor vechi.
 
-## Avantaje și Dezavantaje 
-### Test-Driven Development vs. Dezvoltarea Tradițională
-| **Avantaje**| **Dezavantaje**|
-|:-------------------|:--------|
-|Cod mai bine testat și proiectat | Necesită o curbă de învățare mare|
-|Detectarea rapidă a bug-urilor | Poate fi mai lent pentru dezvoltarea inițială|
-|Documentare implicită prin teste | Uneori testele devin redundante sau complexe|
 
-### Pair Programming vs. Programarea Individuală
-| **Avantaje**| **Dezavantaje**|
-|:-------------------|:--------|
-|Îmbunătățirea calității codului | Cost suplimentar de timp și resurse|
-|Schimb de cunoștințe între membri | Poate fi obositor pentru programatori|
-|Reducerea numărului de bug-uri | Necesită compatibilitate între parteneri|
+
 
 
