@@ -8,7 +8,7 @@
 
 ❓ `Testele unitare` verifică funcționarea corectă a celei mai mici unități de cod, de obicei o funcție sau o metodă, în izolare. Cele mai multe teste unitare au fost scrise pentru componentele de tip `Service` ale proiectului, acestea cuprinzand intreaga logica a aplicatiei. 
 
-În cadrul proiectului, au fost implementate teste unitare pentru următoarele servicii:
+În cadrul proiectului, au fost implementate teste unitare pentru servicii. Cateva exemple sunt:
 - [PlantsService](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-backend/src/test/java/com/mops/bb_backend/service/PlantServiceTest.java)
 - [PostsService](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-backend/src/test/java/com/mops/bb_backend/service/PostServiceTest.java)
 - [UsersService](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-backend/src/test/java/com/mops/bb_backend/service/UserServiceTest.java)
@@ -20,7 +20,7 @@ Aceste teste verifică funcționalitatea metodelor critice din servicii, cum ar 
 
 ❓ `Testele de integrare` verifică modul în care mai multe module sau componente funcționează împreună. Ele asigură că interacțiunile dintre componente sunt corecte. Spre deosebire de testele unitare, testele de integrare folosesc adesea componente reale precum baze de date sau API-uri.
 
-În proiect, au fost implementate teste de integrare pentru următoarele module:
+În proiect, au fost implementate teste de integrare pentru controllere. Cateva exemple sunt:
 - [PlantsController](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-backend/src/test/java/com/mops/bb_backend/controller/PlantControllerTest.java)
 - [PostsController](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-backend/src/test/java/com/mops/bb_backend/controller/PostControllerTest.java)
 - [UsersController](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-backend/src/test/java/com/mops/bb_backend/controller/UserControllerTest.java)
