@@ -2,6 +2,7 @@
 
 ❓ Metoda `Test-Driven Development` (TDD) este o tehnică de dezvoltare software care implică scrierea testelor automate înainte de a scrie codul funcțional. Este o practică esențială ce promovează crearea unui cod de calitate mai bună.
 
+În cadrul proiectului, au fost implementate teste folosind aceasta tehnica pentru [pagina de autentificare](https://github.com/University-Projectss/BotanicBuddy/blob/main/bb-frontend/src/test-helpers/TestProviders.tsx). 
 
 ## Teste unitare
 
