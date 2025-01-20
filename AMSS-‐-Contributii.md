@@ -1,6 +1,6 @@
 În ceea ce privește dezvoltarea diagramelor:
 
-👩‍💻 Enescu Irina Stefania 
+👩‍💻 Enescu Irina Stefania
 * diagrama structurală: [**diagrama de componente**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Component-Diagram), [**diagrama bazei de date**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Database-Diagram) și [**diagramele de workflow**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Workflow-Diagram)
 * diagrama comportamentala: [**diagrama de activitate - sistemul de recompense virtuale**](https://github.com/University-Projectss/BotanicBuddy/wiki/AMSS-%E2%80%90-Activity-Diagram)
 * alt tip de diagrama: [**diagrama Gantt**](https://github.com/University-Projectss/BotanicBuddy/wiki/MOPS-%E2%80%90-Gantt-Diagram)
@@ -21,7 +21,7 @@
 
 În ceea ce privește dezvoltarea software a aplicației:
 
-🛠️ Enescu Irina Stefania 
+🛠️ Enescu Irina Stefania (25%)
 * dezvoltarea functionalitatii de creare a profilului personal de utilizator (backend)
 * implementarea sistemului de autentificare al utilizatorilor (backend)
 * dezvoltarea functionalitatii de adaugare a plantelor in profil (backend)
@@ -33,7 +33,7 @@
 * implementarea sistemului de arhivare a plantelor (backend)
 * implementarea sistemului de oferire si gestionare de recompense (backend)
 
-🛠️ Ghita Darius Filip
+🛠️ Ghita Darius Filip (25%)
 * implementarea paginii de expunere a istoricului de ingrijire a plantelor (frontend)
 * dezvoltarea sistemului de gestionare a ingrijirii plantelor (frontend)
 * implementarea sistemului de arhivare a plantelor (frontend)
@@ -42,7 +42,7 @@
 * fixarea bug-urilor descoperite in urma testarii 
 * implementarea sistemului de activare si dezactivare a functiei de trimitere alerte meteo
 
-🛠️ Panait Ana-Maria 
+🛠️ Panait Ana-Maria (25%)
 * dezvoltarea functionalitatii de creare a profilului personal de utilizator (backend)
 * integrarea sistemului OpenAI pentru generarea recomandarilor de ingrjire a plantelor (backend)
 * integrarea sistemului de colectare de date meteo in timp real (backend)
@@ -51,7 +51,7 @@
 * implementarea unui serviciu automat de trimitere a alertelor meteo (backend)
 * dezvoltarea functionalitatii de adaugare si apreciere de postari (backend)
 
-🛠️ Udrea Robert George 
+🛠️ Udrea Robert George (25%)
 * crearea paginii de creare cont de utilizator, respectiv logare (frontend)
 * implementarea sistemului de autentificare al utilizatorilor (frontend)
 * implementarea paginii principale de expunere a plantelor inregistate in profil (frontend)
